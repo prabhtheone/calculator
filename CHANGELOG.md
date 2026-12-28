@@ -3,6 +3,10 @@
 All versions built 28 December 2026. Each future version will be
 committed, tagged (`vX.Y`) and pushed to GitHub.
 
+## v1.5 (versionCode 6)
+- Wide pill-oval buttons filling the keypad, 6dp gap, zero overlap
+  (bounds asserted in UI tests), matching Google Calculator sizing.
+
 ## v1.4 (versionCode 5)
 - Buttons consume the whole keypad space, minimal uniform gap.
 
