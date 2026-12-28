@@ -152,7 +152,7 @@ private fun Modifier.glass(base: Color, shape: Shape): Modifier {
         .border(
             1.dp,
             if (light) Color(0xFF9AA0B4).copy(alpha = 0.55f)
-            else CalcColors.EmeraldBright.copy(alpha = 0.22f),
+            else CalcColors.OrangeBright.copy(alpha = 0.22f),
             shape
         )
 }
@@ -162,7 +162,7 @@ private fun Modifier.glass(base: Color, shape: Shape): Modifier {
 private fun pressScale(interaction: MutableInteractionSource): Float {
     val pressed by interaction.collectIsPressedAsState()
     val scale by animateFloatAsState(
-        targetValue = if (pressed) 0.95f else 1f,
+        targetValue = 1f,
         animationSpec = tween(durationMillis = 120),
         label = "pressScale"
     )
@@ -217,7 +217,7 @@ fun CalculatorScreen(
         // above, current calculation below, keypad underneath.
         Card(
             modifier = Modifier.fillMaxWidth()
-                .height((LocalConfiguration.current.screenHeightDp - 625).coerceIn(160, 320).dp)
+                .height((LocalConfiguration.current.screenHeightDp - 545).coerceIn(160, 320).dp)
                 .glass(
                     if (dark) Color(0xFF122019) else CalcColors.LightSurface,
                     RoundedCornerShape(24.dp)
@@ -270,7 +270,7 @@ fun CalculatorScreen(
                                 )
                                 Text(
                                     text = step.result,
-                                    color = CalcColors.EmeraldBright,
+                                    color = CalcColors.OrangeBright,
                                     fontSize = (30 * scale).sp,
                                     fontWeight = FontWeight.ExtraBold,
                                     modifier = Modifier
@@ -317,7 +317,7 @@ fun CalculatorScreen(
                         )
                         preview != null && expression.isNotEmpty() -> Text(
                             "= $preview",
-                            color = CalcColors.EmeraldBright,
+                            color = CalcColors.OrangeBright,
                             fontSize = (40 * scale).sp,
                             fontWeight = FontWeight.ExtraBold,
                             textAlign = TextAlign.End,
@@ -326,7 +326,7 @@ fun CalculatorScreen(
                         )
                         justEvaluated && preview != null -> Text(
                             "= $preview",
-                            color = CalcColors.EmeraldBright,
+                            color = CalcColors.OrangeBright,
                             fontSize = (40 * scale).sp,
                             fontWeight = FontWeight.ExtraBold,
                             textAlign = TextAlign.End,
@@ -407,7 +407,7 @@ fun CalculatorScreen(
                     // height with only a small uniform 8dp gap.
                     RoundKey(
                         text = key.label,
-                        bg = if (key.operator) CalcColors.Emerald else numberBg,
+                        bg = if (key.operator) CalcColors.Orange else numberBg,
                         fg = if (key.operator) Color.White else numberFg,
                         scale = scale,
                         modifier = Modifier.weight(1f).fillMaxHeight()
@@ -455,14 +455,14 @@ private fun RoundKey(
     Box(
         modifier = modifier
             .graphicsLayer { scaleX = pressScaleValue; scaleY = pressScaleValue }
-            .glass(bg, RoundedCornerShape(percent = 50))
-            .clickable(interactionSource = interaction, indication = ripple(color = CalcColors.EmeraldBright)) { onClick() }
+            .glass(bg, RoundedCornerShape(50.dp))
+            .clickable(interactionSource = interaction, indication = ripple(color = CalcColors.OrangeBright)) { onClick() }
             .semantics { contentDescription = text },
         contentAlignment = Alignment.Center
     ) {
         Text(
             text, color = fg,
-            fontSize = ((if (text.length > 1) 36 else 42) * scale).sp,
+            fontSize = ((if (text.length > 1) 26 else 30) * scale).sp,
             fontWeight = FontWeight.SemiBold
         )
     }
@@ -484,7 +484,7 @@ private fun PillButton(
         modifier = modifier
             .graphicsLayer { scaleX = pressScaleValue; scaleY = pressScaleValue }
             .glass(bg, RoundedCornerShape(31.dp))
-            .clickable(interactionSource = interaction, indication = ripple(color = CalcColors.EmeraldBright)) { onClick() }
+            .clickable(interactionSource = interaction, indication = ripple(color = CalcColors.OrangeBright)) { onClick() }
             .semantics { contentDescription = text },
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically
@@ -586,7 +586,7 @@ fun HistoryScreen(
                                 Text(entry.expression, fontSize = (24 * scale).sp)
                                 Text(
                                     "= ${entry.result}",
-                                    color = CalcColors.EmeraldBright,
+                                    color = CalcColors.OrangeBright,
                                     fontSize = (32 * scale).sp,
                                     fontWeight = FontWeight.ExtraBold
                                 )
@@ -685,14 +685,14 @@ fun SettingsScreen(viewModel: CalculatorViewModel, settings: AppSettings) {
             ) {
                 Box(
                     modifier = Modifier.size(56.dp).clip(RoundedCornerShape(14.dp))
-                        .background(CalcColors.Emerald),
+                        .background(CalcColors.Orange),
                     contentAlignment = Alignment.Center
                 ) {
                     Icon(Icons.Filled.Calculate, contentDescription = null,
                         tint = Color.White, modifier = Modifier.size(34.dp))
                 }
                 Spacer(Modifier.height(10.dp))
-                Text("CALCULATOR", fontSize = (22 * scale).sp, fontWeight = FontWeight.Bold)
+                Text("Smart Calculator", fontSize = (22 * scale).sp, fontWeight = FontWeight.Bold)
                 Text(
                     "Simple. Smart. Reliable.",
                     fontSize = (16 * scale).sp,
@@ -738,7 +738,7 @@ fun SettingsScreen(viewModel: CalculatorViewModel, settings: AppSettings) {
     if (showAbout) {
         AlertDialog(
             onDismissRequest = { showAbout = false },
-            title = { Text("CALCULATOR") },
+            title = { Text("Smart Calculator") },
             text = {
                 Text(
                     "Version 1.0\n\n" +
@@ -791,7 +791,7 @@ private fun SwitchRow(label: String, checked: Boolean, scale: Float, onChange: (
         Switch(
             checked = checked,
             onCheckedChange = onChange,
-            colors = SwitchDefaults.colors(checkedTrackColor = CalcColors.Emerald, checkedThumbColor = Color.White)
+            colors = SwitchDefaults.colors(checkedTrackColor = CalcColors.Orange, checkedThumbColor = Color.White)
         )
     }
 }
