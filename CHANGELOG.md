@@ -3,6 +3,12 @@
 All versions built 28 December 2026. Each future version will be
 committed, tagged (`vX.Y`) and pushed to GitHub.
 
+## v1.1 (versionCode 2)
+- Heading removed, Settings top-right, larger display.
+- Continuous calculation workspace: steps stay visible
+  (75 + 25 = 100, then + 25 = 100 + 25 = 125), any displayed
+  result tappable to reuse, workspace restored from History.
+
 ## v1.0 (versionCode 1)
 - Initial release: Kotlin/Compose/Material3, Room history that never
   disappears automatically (only AC + confirmation clears it),
