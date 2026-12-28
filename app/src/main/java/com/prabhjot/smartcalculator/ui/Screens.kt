@@ -455,14 +455,14 @@ private fun RoundKey(
     Box(
         modifier = modifier
             .graphicsLayer { scaleX = pressScaleValue; scaleY = pressScaleValue }
-            .glass(bg, RoundedCornerShape(50.dp))
+            .glass(bg, RoundedCornerShape(24.dp))
             .clickable(interactionSource = interaction, indication = ripple(color = CalcColors.OrangeBright)) { onClick() }
             .semantics { contentDescription = text },
         contentAlignment = Alignment.Center
     ) {
         Text(
             text, color = fg,
-            fontSize = ((if (text.length > 1) 30 else 34) * scale).sp,
+            fontSize = ((if (text.length > 1) 36 else 42) * scale).sp,
             fontWeight = FontWeight.SemiBold
         )
     }

@@ -3,6 +3,9 @@
 All versions built 28 December 2026. Each future version will be
 committed, tagged (`vX.Y`) and pushed to GitHub.
 
+## v1.4 (versionCode 5)
+- Buttons consume the whole keypad space, minimal uniform gap.
+
 ## v1.3 (versionCode 4)
 - Real-device (Pixel 8) layout fixes: responsive display height,
   large cell-filling buttons, no clipped workspace step,
