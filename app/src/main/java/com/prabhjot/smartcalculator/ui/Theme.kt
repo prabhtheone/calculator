@@ -11,30 +11,30 @@ import androidx.compose.ui.unit.sp
 import com.prabhjot.smartcalculator.data.AppTheme
 
 object CalcColors {
-    // Charcoal + orange identity.
-    val Orange = Color(0xFFF57C00)
-    val OrangeBright = Color(0xFFFF8F00)
+    // Premium black + emerald identity (v1.6). No orange anywhere.
+    val Emerald = Color(0xFF00A86B)
+    val EmeraldBright = Color(0xFF00C853)
     val Red = Color(0xFFE91E3C) // AC only: clearly destructive
-    val DarkBg = Color(0xFF121218)
-    val DarkSurface = Color(0xFF1E1E26)
-    val DarkButton = Color(0xFF2A2A35)
-    val LightBg = Color(0xFFF7F3F0)
-    val LightSurface = Color(0xFFF3ECE6)
-    val LightButton = Color(0xFFE8DCD2)
+    val DarkBg = Color(0xFF050807)
+    val DarkSurface = Color(0xFF0E1512)
+    val DarkButton = Color(0xFF1C2621)
+    val LightBg = Color(0xFFF2F7F4)
+    val LightSurface = Color(0xFFEDF5F0)
+    val LightButton = Color(0xFFD3E6DA)
 }
 
 @Composable
 fun SmartCalculatorTheme(theme: AppTheme, fontScale: Float, content: @Composable () -> Unit) {
     val colors = when (theme) {
         AppTheme.DARK -> darkColorScheme(
-            primary = CalcColors.Orange,
+            primary = CalcColors.Emerald,
             background = CalcColors.DarkBg,
             surface = CalcColors.DarkSurface,
             onBackground = Color.White,
             onSurface = Color.White
         )
         AppTheme.LIGHT -> lightColorScheme(
-            primary = CalcColors.Orange,
+            primary = CalcColors.Emerald,
             background = CalcColors.LightBg,
             surface = CalcColors.LightSurface,
             onBackground = Color(0xFF16161C),

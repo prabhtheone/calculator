@@ -3,6 +3,11 @@
 All versions built 28 December 2026. Each future version will be
 committed, tagged (`vX.Y`) and pushed to GitHub.
 
+## v1.6 (versionCode 7)
+- Black + emerald green theme; all orange removed (AC stays red).
+- Security review: no INTERNET permission (only VIBRATE), no logging,
+  no ads/trackers/analytics, AndroidX-only dependencies.
+
 ## v1.5 (versionCode 6)
 - Wide pill-oval buttons filling the keypad, 6dp gap, zero overlap
   (bounds asserted in UI tests), matching Google Calculator sizing.
