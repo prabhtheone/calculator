@@ -3,6 +3,10 @@
 All versions built 28 December 2026. Each future version will be
 committed, tagged (`vX.Y`) and pushed to GitHub.
 
+## v1.2 (versionCode 3)
+- Bigger digits/icons, taller display, glassmorphism,
+  press animation (0.95 scale, 120ms) + ripple on all controls.
+
 ## v1.1 (versionCode 2)
 - Heading removed, Settings top-right, larger display.
 - Continuous calculation workspace: steps stay visible

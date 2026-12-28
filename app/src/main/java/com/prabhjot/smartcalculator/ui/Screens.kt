@@ -162,7 +162,7 @@ private fun Modifier.glass(base: Color, shape: Shape): Modifier {
 private fun pressScale(interaction: MutableInteractionSource): Float {
     val pressed by interaction.collectIsPressedAsState()
     val scale by animateFloatAsState(
-        targetValue = 1f,
+        targetValue = if (pressed) 0.95f else 1f,
         animationSpec = tween(durationMillis = 120),
         label = "pressScale"
     )
@@ -462,7 +462,7 @@ private fun RoundKey(
     ) {
         Text(
             text, color = fg,
-            fontSize = ((if (text.length > 1) 26 else 30) * scale).sp,
+            fontSize = ((if (text.length > 1) 30 else 34) * scale).sp,
             fontWeight = FontWeight.SemiBold
         )
     }
