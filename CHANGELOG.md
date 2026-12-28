@@ -3,6 +3,11 @@
 All versions built 28 December 2026. Each future version will be
 committed, tagged (`vX.Y`) and pushed to GitHub.
 
+## v1.3 (versionCode 4)
+- Real-device (Pixel 8) layout fixes: responsive display height,
+  large cell-filling buttons, no clipped workspace step,
+  stronger light-theme contrast.
+
 ## v1.2 (versionCode 3)
 - Bigger digits/icons, taller display, glassmorphism,
   press animation (0.95 scale, 120ms) + ripple on all controls.
