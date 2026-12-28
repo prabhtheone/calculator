@@ -3,6 +3,9 @@
 All versions built 28 December 2026. Each future version will be
 committed, tagged (`vX.Y`) and pushed to GitHub.
 
+## v1.8 (versionCode 9)
+- App renamed to **CALCULATOR** (label, Settings footer, About).
+
 ## v1.7 (versionCode 8)
 - Bigger/taller keypad buttons; digit/symbol size kept at 42sp.
 

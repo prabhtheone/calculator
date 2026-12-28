@@ -692,7 +692,7 @@ fun SettingsScreen(viewModel: CalculatorViewModel, settings: AppSettings) {
                         tint = Color.White, modifier = Modifier.size(34.dp))
                 }
                 Spacer(Modifier.height(10.dp))
-                Text("Smart Calculator", fontSize = (22 * scale).sp, fontWeight = FontWeight.Bold)
+                Text("CALCULATOR", fontSize = (22 * scale).sp, fontWeight = FontWeight.Bold)
                 Text(
                     "Simple. Smart. Reliable.",
                     fontSize = (16 * scale).sp,
@@ -738,7 +738,7 @@ fun SettingsScreen(viewModel: CalculatorViewModel, settings: AppSettings) {
     if (showAbout) {
         AlertDialog(
             onDismissRequest = { showAbout = false },
-            title = { Text("Smart Calculator") },
+            title = { Text("CALCULATOR") },
             text = {
                 Text(
                     "Version 1.0\n\n" +
