@@ -217,7 +217,7 @@ fun CalculatorScreen(
         // above, current calculation below, keypad underneath.
         Card(
             modifier = Modifier.fillMaxWidth()
-                .height((LocalConfiguration.current.screenHeightDp - 545).coerceIn(160, 320).dp)
+                .height((LocalConfiguration.current.screenHeightDp - 625).coerceIn(160, 320).dp)
                 .glass(
                     if (dark) Color(0xFF122019) else CalcColors.LightSurface,
                     RoundedCornerShape(24.dp)
@@ -462,7 +462,7 @@ private fun RoundKey(
     ) {
         Text(
             text, color = fg,
-            fontSize = ((if (text.length > 1) 40 else 46) * scale).sp,
+            fontSize = ((if (text.length > 1) 36 else 42) * scale).sp,
             fontWeight = FontWeight.SemiBold
         )
     }

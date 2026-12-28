@@ -3,6 +3,9 @@
 All versions built 28 December 2026. Each future version will be
 committed, tagged (`vX.Y`) and pushed to GitHub.
 
+## v1.7 (versionCode 8)
+- Bigger/taller keypad buttons; digit/symbol size kept at 42sp.
+
 ## v1.6 (versionCode 7)
 - Black + emerald green theme; all orange removed (AC stays red).
 - Security review: no INTERNET permission (only VIBRATE), no logging,
